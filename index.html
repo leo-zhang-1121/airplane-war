@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Airplane War (Canvas)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">Airplane War</div>
+        <div class="hud" aria-live="polite">
+          <div><span class="label">Score</span> <span id="score">0</span></div>
+          <div><span class="label">Lives</span> <span id="lives">3</span></div>
+          <div><span class="label">Level</span> <span id="level">1</span></div>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="game" width="900" height="600" aria-label="Game canvas"></canvas>
+
+        <div id="overlay" class="overlay" hidden>
+          <div class="panel">
+            <h1 id="overlayTitle">Game Over</h1>
+            <p id="overlayText">Final score: 0</p>
+            <div class="controls">
+              <button id="restartBtn" type="button">Restart (R)</button>
+            </div>
+            <p class="hint">
+              Move: <kbd>WASD</kbd> / <kbd>Arrow Keys</kbd> · Shoot: <kbd>Space</kbd>
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="hint">
+          Move: <kbd>WASD</kbd>/<kbd>↑↓←→</kbd> · Shoot: <kbd>Space</kbd> · Restart: <kbd>R</kbd>
+        </div>
+      </footer>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
